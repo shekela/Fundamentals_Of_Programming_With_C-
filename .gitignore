@@ -1,0 +1,14 @@
+# Build files
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
